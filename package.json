@@ -1,0 +1,13 @@
+{
+  "name": "ramo-lirios-particulas-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ramo procedural de partículas tridimensionales y mariposa Morpho articulada",
+  "scripts": {
+    "start": "node tests/server.cjs",
+    "test": "node tests/hybrid.test.js && node tests/optimization.test.js && node tests/review.test.js && node tests/flight.test.js && node tests/browser.cjs",
+    "test:hybrid": "node tests/hybrid-browser.cjs",
+    "test:performance": "node tests/performance.cjs"
+  }
+}
